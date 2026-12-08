@@ -16,7 +16,8 @@ A list of ongoing PITAAA community projects
 <h1> IsoDirectory </h1>
 
 <p> IsoDirectory is a curated list of known labs working in isotopic analysis in archaeology, with the aim of helping improve collaboration by making labs around the world more visible.</p>
-<p>The list can be found <!--<a href= "insert URL">here</a>--></p>
+
+<p>You can view a map <!--<a href= "insert URL">here</a>--> of the labs or skip to the directory <!--<a href= "insert URL">here</a>--> .</p>
 <p>
 <p>To add your lab to this list, submit your facility information  <!--<a href= "insert URL">here</a>--></p>
 <h2>Requirements for being listed</h2>
@@ -45,6 +46,3 @@ A list of ongoing PITAAA community projects
   <li>Future academic employers</li>
   <li>Experts for interviews/li>
 <ul>
-<p> 
-<p>You can view a map of the labs or skip to the directory.</p>
-<p> 
