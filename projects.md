@@ -44,5 +44,5 @@ A list of ongoing PITAAA community projects
   <li>Thesis committee members</li>
   <li>Publication reviewers</li>
   <li>Future academic employers</li>
-  <li>Experts for interviews/li>
+  <li>Experts for interviews</li>
 <ul>
