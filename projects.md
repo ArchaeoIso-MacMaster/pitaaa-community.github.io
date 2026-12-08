@@ -31,7 +31,7 @@ A list of ongoing PITAAA community projects
 <p>To add your lab to this list, submit your facility information  <!--<a href= "insert URL">here</a>--></p>
 <p>
 
-<h2>Requirements for being listed</h2>
+<h4>Requirements for being listed</h4>
 <p>The lab must:</p>
 <ul>
   <li>Actively work on isotope analysis to address archaeological questions (e.g., paleodiet, paleomobility, paleoclimate reconstruction, baseline construction, resource management, etc.)
