@@ -26,10 +26,10 @@ A list of ongoing PITAAA community projects
   <li>Future academic employers</li>
   <li>Experts for interviews</li>
 <ul>
-<p>
-
+<p></ul>
+  
 <p>To add your lab to this list, submit your facility information  <!--<a href= "insert URL">here</a>--></p>
-<p>
+<p> </p>
 
 <h4>Requirements for being listed</h4>
 <p>The lab must:</p>
