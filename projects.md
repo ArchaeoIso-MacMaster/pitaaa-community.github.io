@@ -27,7 +27,10 @@ A list of ongoing PITAAA community projects
   <li>Experts for interviews</li>
 <ul>
 <p>
+
 <p>To add your lab to this list, submit your facility information  <!--<a href= "insert URL">here</a>--></p>
+<p>
+
 <h2>Requirements for being listed</h2>
 <p>The lab must:</p>
 <ul>
